@@ -1,0 +1,67 @@
+field_name,table,category,description,data_type,unit,source_class,role,missing_data_treatment,leakage_risk
+user_id,user_profile,common,Anonymous user identifier,string,-,user-confirmed,id,required,none
+household_size,user_profile,common,Number of people in household,int,persons,user-confirmed,feature,ask once; default 3.5 (assumed) if missing,low
+adult_equivalents,user_profile,common,"Adults=1.0, children 0-12=0.5, 13-17=0.8 (assumed weights)",float,AE,engineered,allocation,derived from household composition,low
+age_band,user_profile,common,Age group of user,categorical,band,user-confirmed,covariate,optional,low
+city,user_profile,common,City of residence,categorical,-,user-confirmed,feature,phone location (home cluster) fallback,none
+city_tier,user_profile,common,Metro / tier-1 / tier-2 / other,categorical,-,externally sourced,feature,derived from city,none
+climate_zone,user_profile,common,Composite/hot-dry/hot-humid/warm-humid/cold,categorical,-,externally sourced,feature,derived from city (e.g. national building-code zoning),none
+weekly_distance_km,transport_features,transport,Total distance travelled per week from location traces,float,km/week,phone-derived,feature - strongest,impute with median of similar users if <7 observed days; flag coverage,"medium: must be observed noisy distance, not true distance"
+trips_per_week,transport_features,transport,Number of detected trips per week,float,trips/week,phone-derived,feature - weak,median impute,low
+avg_moving_speed_kmph,transport_features,transport,Mean speed while moving,float,km/h,phone-derived,feature - moderate,median impute,low
+private_motorised_share_est,transport_features,transport,"Estimated share of distance by car/two-wheeler (classifier output, driver or passenger unresolved)",float,fraction 0-1,phone-derived,feature - strong,use city-tier prior if classifier confidence low,HIGH if classifier trained on the true mode column
+public_transit_share_est,transport_features,transport,Estimated share of distance by bus/metro/train,float,fraction 0-1,phone-derived,feature - moderate,use city-tier prior,medium
+commute_one_way_km,transport_features,transport,Median distance between inferred home and work/study location,float,km,phone-derived,feature - moderate,null if no routine detected,low
+vehicle_type,transport_features,transport,none / two_wheeler / car / ev_car / ev_two_wheeler,categorical,-,user-confirmed,feature - strong,required one-time confirmation; 'unknown' category,low
+fuel_type,transport_features,transport,petrol / diesel / cng / electric / none,categorical,-,user-confirmed,feature - strong,inferred from fuel receipts if uploaded,low
+vehicle_mileage_kmpl,transport_features,transport,Reported or model-looked-up fuel efficiency,float,km/L (km/kg for CNG; km/kWh for EV),user-confirmed,feature - strong,lookup by vehicle type default; flag,low
+typical_occupancy,transport_features,transport,Average persons per private vehicle trip,float,persons,user-confirmed,feature - moderate,"default 1.5 for car, 1.2 for two-wheeler (assumed)",low
+annual_flight_km,transport_features,transport,Flight distance per year (if available),float,km/year,user-confirmed,feature - very strong when >0,0 if none; ask once,medium
+city_congestion_index,transport_features,transport,City congestion proxy affecting fuel use,float,index,externally sourced,feature - weak,city-tier average,low
+annual_transport_emissions_kg_co2e,targets,transport,Ground-truth annual transport emissions (latent true activity x factors),float,kg CO2e/year,target,target,never missing in training,N/A - must not be derivable from features
+diet_type,food_features,food,vegetarian / eggetarian / non_vegetarian / vegan / mixed,categorical,-,user-confirmed,feature - strong,one-time confirmation; infer from grocery mix if missing,medium: must not be defined from the target
+red_meat_kg_pm_pc,food_features,food,Beef/mutton/buffalo purchased per month per capita,float,kg/month/person,bill/receipt-derived,feature - strongest,0 if diet vegetarian; else impute by diet-type median,medium
+poultry_fish_kg_pm_pc,food_features,food,Chicken/fish purchased per month per capita,float,kg/month/person,bill/receipt-derived,feature - strong,same as above,medium
+eggs_per_week_pc,food_features,food,Eggs purchased per week per capita,float,count/week/person,bill/receipt-derived,feature - weak,impute by diet type,low
+dairy_litre_eq_pm_pc,food_features,food,Milk + curd + paneer + ghee in milk-equivalent litres,float,L-eq/month/person,bill/receipt-derived,feature - strong,median by city,medium
+grains_pulses_kg_pm_pc,food_features,food,"Rice, wheat, pulses purchased",float,kg/month/person,bill/receipt-derived,feature - moderate,median impute,low
+fruit_veg_kg_pm_pc,food_features,food,Fruit and vegetables purchased,float,kg/month/person,bill/receipt-derived,feature - moderate,median impute (often bought outside bills),low
+packaged_spend_share_pct,food_features,food,Share of grocery spend on packaged/processed items,float,%,bill/receipt-derived,feature - weak-moderate,null -> 0 flag,low
+eating_out_meals_pm,food_features,food,Restaurant + delivery meals per month per capita,float,meals/month/person,bill/receipt-derived,feature - moderate,from delivery-app / bank receipts; 0 if none,low
+delivery_orders_pm,food_features,food,Food delivery orders per month (subset of eating-out),float,orders/month,bill/receipt-derived,feature - weak,0 if none,low
+food_waste_pct_est,food_features,food,Estimated share of food wasted,float,%,user-confirmed,feature - weak/uncertain,default 20% (assumed) if missing,HIGH if using true waste
+composting_flag,food_features,food,Whether household composts food waste,boolean,-,user-confirmed,feature - weak,default false,low
+annual_food_emissions_kg_co2e,targets,food,Ground-truth annual food emissions incl. waste disposal,float,kg CO2e/year,target,target,never missing,N/A
+monthly_kwh,energy_features,energy,Electricity consumption in the billing period (normalised to 30 days),float,kWh/month,bill/receipt-derived,feature - strongest,interpolate from neighbours; seasonal index fill,medium: do not feed target-derived kWh
+billing_days,energy_features,energy,Days in billing period,int,days,bill/receipt-derived,normaliser,default 30,low
+bill_month,energy_features,energy,Calendar month of billing period midpoint,int,1-12,bill/receipt-derived,feature,required,low
+seasonal_index,energy_features,energy,Ratio of month's typical consumption to annual mean for climate zone,float,ratio,externally sourced,feature,from climate-zone lookup,low
+lpg_kg_pm,energy_features,energy,LPG consumed per month (cylinders x 14.2 / months between refills),float,kg/month,bill/receipt-derived,feature - strong,0 if PNG; impute city median,low
+png_scm_pm,energy_features,energy,Piped gas consumption,float,SCM/month,bill/receipt-derived,feature - strong,0 if LPG,low
+solar_gen_kwh_pm,energy_features,energy,Rooftop solar generation or net-meter export,float,kWh/month,bill/receipt-derived,feature,0 if none,low
+grid_ef_kg_per_kwh,energy_features,energy,Grid emission factor applied,float,kg CO2/kWh,externally sourced,parameter,national default,N/A - factor not a learned feature
+has_ac,energy_features,energy,Air conditioner owned,boolean,-,user-confirmed,feature - moderate,default false,low
+home_area_sqft,energy_features,energy,Approximate dwelling area,float,sq ft,user-confirmed,feature - weak-moderate,city/tier median,low
+annual_household_energy_emissions_kg_co2e,targets,energy,Per-person allocated household electricity+gas emissions,float,kg CO2e/year/person,target,target,never missing,N/A
+daily_screen_hours,digital_features,energy_digital,Average screen-on hours per day,float,h/day,phone-derived,feature - weak-moderate,median by age band,low
+streaming_hours_pd,digital_features,energy_digital,Video/music streaming app hours per day,float,h/day,phone-derived,feature - strong,0 if no app usage,low
+gaming_hours_pd,digital_features,energy_digital,Gaming hours per day,float,h/day,phone-derived,feature - moderate,0 if none,low
+mobile_data_gb_pm,digital_features,energy_digital,Mobile data used per month,float,GB/month,phone-derived,feature - strong,carrier-reported else median,low
+wifi_data_gb_pm,digital_features,energy_digital,Wi-Fi data used per month,float,GB/month,phone-derived,feature - strong,median impute,low
+device_model,digital_features,energy_digital,Primary phone model,string,-,phone-derived,lookup key,unknown -> class average,low
+device_age_years,digital_features,energy_digital,Age of primary device,float,years,user-confirmed,feature - moderate,default 2,low
+n_personal_devices,digital_features,energy_digital,Phones/laptops/tablets/consoles owned,int,count,user-confirmed,feature - moderate,default 2,low
+tv_laptop_hours_pd,digital_features,energy_digital,Non-phone screen hours (cannot be measured from phone),float,h/day,user-confirmed,feature - weak,default 2,medium: self-report bias
+device_home_kwh_memo,digital_features,energy_digital,MEMO: estimated device electricity at home (not part of digital target),float,kWh/year,engineered,memo - excluded from target,derived,HIGH if used in both targets
+annual_personal_digital_emissions_kg_co2e,targets,energy_digital,Network/data-centre + amortised embodied device emissions,float,kg CO2e/year,target,target,never missing,N/A
+monthly_clothing_spend_inr,clothing_features,clothing,Clothing + footwear + accessories spend,float,INR/month,bill/receipt-derived,feature - strongest,0 if none; imputed from bank SMS if available,medium
+items_purchased_pm,clothing_features,clothing,Garment items purchased per month,float,items/month,bill/receipt-derived,feature - strongest,estimate from spend / average item price,medium
+cotton_share,clothing_features,clothing,Share of items classified as cotton (from receipt descriptions),float,fraction,bill/receipt-derived,feature - moderate,unknown -> 0.5 assumed,low
+polyester_share,clothing_features,clothing,Share synthetic/polyester,float,fraction,bill/receipt-derived,feature - moderate,unknown -> 0.3 assumed,low
+denim_items_pm,clothing_features,clothing,Denim/jeans items per month,float,items/month,bill/receipt-derived,feature - moderate,0 default,low
+footwear_pairs_year,clothing_features,clothing,Footwear pairs bought per year,float,pairs/year,bill/receipt-derived,feature - moderate,median impute,low
+secondhand_share,clothing_features,clothing,Share of purchases second-hand,float,fraction,user-confirmed,feature - moderate,0 default,low
+return_rate,clothing_features,clothing,Share of ordered items returned,float,fraction,bill/receipt-derived,feature - weak,0 default,low
+avg_lifespan_years,clothing_features,clothing,Average years a garment is worn,float,years,user-confirmed,feature - weak,default 3 (assumed),low
+donation_reuse_flag,clothing_features,clothing,Donates/reuses clothes,boolean,-,user-confirmed,feature - weak,default false,low
+annual_clothing_emissions_kg_co2e,targets,clothing,Ground-truth production/logistics emissions of items acquired in year,float,kg CO2e/year,target,target,never missing,N/A
