@@ -1,0 +1,1897 @@
+{
+  "synthetic_user_id": "SYN_USER_019",
+  "synthetic_record": true,
+  "profile_period": {
+    "start": "2026-10-01",
+    "end": "2026-10-31"
+  },
+  "user_onboarding": {
+    "city": "Visakhapatnam",
+    "country": "India",
+    "household_size": 3,
+    "declared_vehicle_type": "none",
+    "declared_fuel_type": null,
+    "optional_diet_pattern": "mixed",
+    "user_confirmed_details": {
+      "usual_commute_days_per_week": 6,
+      "household_shares_electricity_bill": true,
+      "vehicle_is_personally_used": false
+    }
+  },
+  "permissions": {
+    "gps_location": true,
+    "movement_activity": true,
+    "digital_wellbeing": true,
+    "network_usage": true,
+    "grocery_receipt_extraction": true,
+    "clothing_order_history": true
+  },
+  "transport": {
+    "trip_records": [
+      {
+        "trip_id": "SYN_USER_019-TR-01-1",
+        "started_at": "2026-10-01T08:05:00+05:30",
+        "ended_at": "2026-10-01T08:31:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.62464,
+          "lon": 83.15325
+        },
+        "gps_distance_km": 6.9,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.61,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-01-2",
+        "started_at": "2026-10-01T18:05:00+05:30",
+        "ended_at": "2026-10-01T18:27:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.76428,
+          "lon": 83.13718
+        },
+        "gps_distance_km": 8.6,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.62,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-02-1",
+        "started_at": "2026-10-02T08:50:00+05:30",
+        "ended_at": "2026-10-02T09:01:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.71743,
+          "lon": 83.18635
+        },
+        "gps_distance_km": 3.4,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.68,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-02-2",
+        "started_at": "2026-10-02T18:50:00+05:30",
+        "ended_at": "2026-10-02T19:19:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.74896,
+          "lon": 83.15325
+        },
+        "gps_distance_km": 6.9,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.66,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-03-1",
+        "started_at": "2026-10-03T08:50:00+05:30",
+        "ended_at": "2026-10-03T09:15:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.73455,
+          "lon": 83.26862
+        },
+        "gps_distance_km": 5.3,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.7,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-03-2",
+        "started_at": "2026-10-03T18:05:00+05:30",
+        "ended_at": "2026-10-03T18:42:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.7832,
+          "lon": 83.31968
+        },
+        "gps_distance_km": 10.7,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.56,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-04-1",
+        "started_at": "2026-10-04T08:35:00+05:30",
+        "ended_at": "2026-10-04T09:17:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.5913,
+          "lon": 83.11827
+        },
+        "gps_distance_km": 10.6,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.6,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-04-2",
+        "started_at": "2026-10-04T18:05:00+05:30",
+        "ended_at": "2026-10-04T18:57:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.57509,
+          "lon": 83.33575
+        },
+        "gps_distance_km": 12.4,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.59,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-05-1",
+        "started_at": "2026-10-05T08:35:00+05:30",
+        "ended_at": "2026-10-05T09:04:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.59581,
+          "lon": 83.12299
+        },
+        "gps_distance_km": 10.1,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.86,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-05-2",
+        "started_at": "2026-10-05T18:05:00+05:30",
+        "ended_at": "2026-10-05T18:34:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.62554,
+          "lon": 83.2828
+        },
+        "gps_distance_km": 6.8,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.86,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-08-1",
+        "started_at": "2026-10-08T08:20:00+05:30",
+        "ended_at": "2026-10-08T09:08:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.7832,
+          "lon": 83.31968
+        },
+        "gps_distance_km": 10.7,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.68,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-08-2",
+        "started_at": "2026-10-08T18:05:00+05:30",
+        "ended_at": "2026-10-08T18:28:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.75707,
+          "lon": 83.29226
+        },
+        "gps_distance_km": 7.8,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.8,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-09-1",
+        "started_at": "2026-10-09T08:35:00+05:30",
+        "ended_at": "2026-10-09T09:08:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.76788,
+          "lon": 83.3036
+        },
+        "gps_distance_km": 9.0,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.69,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-09-2",
+        "started_at": "2026-10-09T18:20:00+05:30",
+        "ended_at": "2026-10-09T18:52:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.79761,
+          "lon": 83.10219
+        },
+        "gps_distance_km": 12.3,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.54,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-10-1",
+        "started_at": "2026-10-10T08:50:00+05:30",
+        "ended_at": "2026-10-10T09:46:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.58139,
+          "lon": 83.32913
+        },
+        "gps_distance_km": 11.7,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.7,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-10-2",
+        "started_at": "2026-10-10T18:20:00+05:30",
+        "ended_at": "2026-10-10T18:49:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.7868,
+          "lon": 83.11354
+        },
+        "gps_distance_km": 11.1,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.66,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-11-1",
+        "started_at": "2026-10-11T08:05:00+05:30",
+        "ended_at": "2026-10-11T08:14:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.65257,
+          "lon": 83.25443
+        },
+        "gps_distance_km": 3.8,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.81,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-11-2",
+        "started_at": "2026-10-11T18:50:00+05:30",
+        "ended_at": "2026-10-11T19:49:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.80121,
+          "lon": 83.09841
+        },
+        "gps_distance_km": 12.7,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.79,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-12-1",
+        "started_at": "2026-10-12T08:05:00+05:30",
+        "ended_at": "2026-10-12T08:29:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.63004,
+          "lon": 83.27807
+        },
+        "gps_distance_km": 6.3,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "public_transit",
+          "confidence": 0.67,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-12-2",
+        "started_at": "2026-10-12T18:35:00+05:30",
+        "ended_at": "2026-10-12T19:06:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.5904,
+          "lon": 83.31968
+        },
+        "gps_distance_km": 10.7,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.69,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-13-1",
+        "started_at": "2026-10-13T08:05:00+05:30",
+        "ended_at": "2026-10-13T08:30:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.60121,
+          "lon": 83.30833
+        },
+        "gps_distance_km": 9.5,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.66,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-13-2",
+        "started_at": "2026-10-13T18:05:00+05:30",
+        "ended_at": "2026-10-13T18:36:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.77599,
+          "lon": 83.31211
+        },
+        "gps_distance_km": 9.9,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.78,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-14-1",
+        "started_at": "2026-10-14T08:35:00+05:30",
+        "ended_at": "2026-10-14T09:06:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.75797,
+          "lon": 83.1438
+        },
+        "gps_distance_km": 7.9,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "unknown",
+          "confidence": 0.72,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-14-2",
+        "started_at": "2026-10-14T18:20:00+05:30",
+        "ended_at": "2026-10-14T18:51:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.60662,
+          "lon": 83.13434
+        },
+        "gps_distance_km": 8.9,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.74,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-15-1",
+        "started_at": "2026-10-15T08:50:00+05:30",
+        "ended_at": "2026-10-15T09:15:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.73815,
+          "lon": 83.1646
+        },
+        "gps_distance_km": 5.7,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.77,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-15-2",
+        "started_at": "2026-10-15T18:35:00+05:30",
+        "ended_at": "2026-10-15T18:44:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.72013,
+          "lon": 83.25349
+        },
+        "gps_distance_km": 3.7,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.68,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-16-1",
+        "started_at": "2026-10-16T08:35:00+05:30",
+        "ended_at": "2026-10-16T08:57:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.64536,
+          "lon": 83.262
+        },
+        "gps_distance_km": 4.6,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.57,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-16-2",
+        "started_at": "2026-10-16T18:35:00+05:30",
+        "ended_at": "2026-10-16T19:13:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.76608,
+          "lon": 83.13529
+        },
+        "gps_distance_km": 8.8,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.65,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-17-1",
+        "started_at": "2026-10-17T08:50:00+05:30",
+        "ended_at": "2026-10-17T09:15:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.60482,
+          "lon": 83.30455
+        },
+        "gps_distance_km": 9.1,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.87,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-17-2",
+        "started_at": "2026-10-17T18:50:00+05:30",
+        "ended_at": "2026-10-17T19:07:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.62734,
+          "lon": 83.15609
+        },
+        "gps_distance_km": 6.6,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.56,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-18-1",
+        "started_at": "2026-10-18T08:50:00+05:30",
+        "ended_at": "2026-10-18T09:08:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.64356,
+          "lon": 83.17311
+        },
+        "gps_distance_km": 4.8,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "public_transit",
+          "confidence": 0.76,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-18-2",
+        "started_at": "2026-10-18T18:50:00+05:30",
+        "ended_at": "2026-10-18T19:03:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.64085,
+          "lon": 83.26673
+        },
+        "gps_distance_km": 5.1,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.83,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-19-1",
+        "started_at": "2026-10-19T08:35:00+05:30",
+        "ended_at": "2026-10-19T09:23:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.79581,
+          "lon": 83.33292
+        },
+        "gps_distance_km": 12.1,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.87,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-19-2",
+        "started_at": "2026-10-19T18:05:00+05:30",
+        "ended_at": "2026-10-19T18:28:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.73275,
+          "lon": 83.17027
+        },
+        "gps_distance_km": 5.1,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.81,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-20-1",
+        "started_at": "2026-10-20T08:20:00+05:30",
+        "ended_at": "2026-10-20T08:46:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.73905,
+          "lon": 83.16366
+        },
+        "gps_distance_km": 5.8,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.88,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-20-2",
+        "started_at": "2026-10-20T18:20:00+05:30",
+        "ended_at": "2026-10-20T19:02:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.77689,
+          "lon": 83.31306
+        },
+        "gps_distance_km": 10.0,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.6,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-21-1",
+        "started_at": "2026-10-21T08:20:00+05:30",
+        "ended_at": "2026-10-21T08:45:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.62284,
+          "lon": 83.15136
+        },
+        "gps_distance_km": 7.1,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.52,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-21-2",
+        "started_at": "2026-10-21T18:05:00+05:30",
+        "ended_at": "2026-10-21T18:16:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.64806,
+          "lon": 83.25916
+        },
+        "gps_distance_km": 4.3,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.63,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-22-1",
+        "started_at": "2026-10-22T08:50:00+05:30",
+        "ended_at": "2026-10-22T09:14:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.73995,
+          "lon": 83.16271
+        },
+        "gps_distance_km": 5.9,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.58,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-22-2",
+        "started_at": "2026-10-22T18:35:00+05:30",
+        "ended_at": "2026-10-22T19:08:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.80392,
+          "lon": 83.34143
+        },
+        "gps_distance_km": 13.0,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.63,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-23-1",
+        "started_at": "2026-10-23T08:20:00+05:30",
+        "ended_at": "2026-10-23T08:57:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.77509,
+          "lon": 83.31117
+        },
+        "gps_distance_km": 9.8,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.64,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-23-2",
+        "started_at": "2026-10-23T18:05:00+05:30",
+        "ended_at": "2026-10-23T18:46:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.5886,
+          "lon": 83.32157
+        },
+        "gps_distance_km": 10.9,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.54,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-24-1",
+        "started_at": "2026-10-24T08:20:00+05:30",
+        "ended_at": "2026-10-24T08:45:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.76788,
+          "lon": 83.3036
+        },
+        "gps_distance_km": 9.0,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.66,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-24-2",
+        "started_at": "2026-10-24T18:20:00+05:30",
+        "ended_at": "2026-10-24T18:52:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.75977,
+          "lon": 83.29509
+        },
+        "gps_distance_km": 8.1,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.85,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-25-1",
+        "started_at": "2026-10-25T08:35:00+05:30",
+        "ended_at": "2026-10-25T09:11:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.61112,
+          "lon": 83.29793
+        },
+        "gps_distance_km": 8.4,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.78,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-25-2",
+        "started_at": "2026-10-25T18:05:00+05:30",
+        "ended_at": "2026-10-25T18:39:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.75166,
+          "lon": 83.28658
+        },
+        "gps_distance_km": 7.2,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "unknown",
+          "confidence": 0.64,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-26-1",
+        "started_at": "2026-10-26T08:50:00+05:30",
+        "ended_at": "2026-10-26T09:05:00+05:30",
+        "start": {
+          "label": "home_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "work_or_college_area",
+          "lat": 17.64266,
+          "lon": 83.26483
+        },
+        "gps_distance_km": 4.9,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.83,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      },
+      {
+        "trip_id": "SYN_USER_019-TR-26-2",
+        "started_at": "2026-10-26T18:35:00+05:30",
+        "ended_at": "2026-10-26T19:00:00+05:30",
+        "start": {
+          "label": "work_or_college_area",
+          "lat": 17.6868,
+          "lon": 83.2185
+        },
+        "end": {
+          "label": "home_area",
+          "lat": 17.62194,
+          "lon": 83.28658
+        },
+        "gps_distance_km": 7.2,
+        "distance_source": "phone_location_estimate",
+        "mode_signal": {
+          "candidate": "walk",
+          "confidence": 0.58,
+          "basis": "motion_and_route_pattern"
+        },
+        "mode_confirmed_by_user": false
+      }
+    ],
+    "movement_observations": [
+      {
+        "observed_at": "2026-10-02T23:55:00+05:30",
+        "steps": 7515,
+        "active_minutes": 29,
+        "source": "phone_activity_permission"
+      },
+      {
+        "observed_at": "2026-10-05T23:55:00+05:30",
+        "steps": 4796,
+        "active_minutes": 30,
+        "source": "phone_activity_permission"
+      },
+      {
+        "observed_at": "2026-10-09T23:55:00+05:30",
+        "steps": 10942,
+        "active_minutes": 61,
+        "source": "phone_activity_permission"
+      },
+      {
+        "observed_at": "2026-10-12T23:55:00+05:30",
+        "steps": 11543,
+        "active_minutes": 32,
+        "source": "phone_activity_permission"
+      },
+      {
+        "observed_at": "2026-10-16T23:55:00+05:30",
+        "steps": 7558,
+        "active_minutes": 67,
+        "source": "phone_activity_permission"
+      },
+      {
+        "observed_at": "2026-10-20T23:55:00+05:30",
+        "steps": 7937,
+        "active_minutes": 48,
+        "source": "phone_activity_permission"
+      },
+      {
+        "observed_at": "2026-10-24T23:55:00+05:30",
+        "steps": 3583,
+        "active_minutes": 22,
+        "source": "phone_activity_permission"
+      },
+      {
+        "observed_at": "2026-10-27T23:55:00+05:30",
+        "steps": 9680,
+        "active_minutes": 99,
+        "source": "phone_activity_permission"
+      }
+    ],
+    "coverage_note": "Sampled observation window; missing days are not zero travel. GPS-derived mode candidates are uncertain."
+  },
+  "food": {
+    "grocery_line_items": [
+      {
+        "purchased_at": "2026-10-03T19:10:00+05:30",
+        "merchant_type": "online_grocery",
+        "product_name": "Chicken",
+        "food_category": "meat",
+        "quantity": 0.98,
+        "unit": "kg",
+        "line_total_inr": 46.84,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.95
+      },
+      {
+        "purchased_at": "2026-10-03T19:10:00+05:30",
+        "merchant_type": "supermarket",
+        "product_name": "Milk",
+        "food_category": "dairy",
+        "quantity": 2.26,
+        "unit": "L",
+        "line_total_inr": 90.45,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.86
+      },
+      {
+        "purchased_at": "2026-10-03T20:10:00+05:30",
+        "merchant_type": "online_grocery",
+        "product_name": "Tomatoes",
+        "food_category": "vegetables",
+        "quantity": 0.74,
+        "unit": "kg",
+        "line_total_inr": 33.23,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.87
+      },
+      {
+        "purchased_at": "2026-10-03T10:40:00+05:30",
+        "merchant_type": "local_grocery",
+        "product_name": "Oats",
+        "food_category": "grains",
+        "quantity": 0.45,
+        "unit": "kg",
+        "line_total_inr": 34.59,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.91
+      },
+      {
+        "purchased_at": "2026-10-03T17:25:00+05:30",
+        "merchant_type": "local_grocery",
+        "product_name": "Eggs",
+        "food_category": "eggs",
+        "quantity": 4.74,
+        "unit": "piece",
+        "line_total_inr": 441.28,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.95
+      },
+      {
+        "purchased_at": "2026-10-03T11:10:00+05:30",
+        "merchant_type": "local_grocery",
+        "product_name": "Apples",
+        "food_category": "fruit",
+        "quantity": 1.07,
+        "unit": "kg",
+        "line_total_inr": 155.82,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.85
+      },
+      {
+        "purchased_at": "2026-10-13T18:25:00+05:30",
+        "merchant_type": "local_grocery",
+        "product_name": "Fish",
+        "food_category": "seafood",
+        "quantity": 0.37,
+        "unit": "kg",
+        "line_total_inr": 62.18,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.93
+      },
+      {
+        "purchased_at": "2026-10-13T14:10:00+05:30",
+        "merchant_type": "supermarket",
+        "product_name": "Packaged snacks",
+        "food_category": "processed_food",
+        "quantity": 2.62,
+        "unit": "pack",
+        "line_total_inr": 463.84,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.86
+      },
+      {
+        "purchased_at": "2026-10-13T13:40:00+05:30",
+        "merchant_type": "supermarket",
+        "product_name": "Apples",
+        "food_category": "fruit",
+        "quantity": 0.88,
+        "unit": "kg",
+        "line_total_inr": 138.05,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.93
+      },
+      {
+        "purchased_at": "2026-10-13T20:10:00+05:30",
+        "merchant_type": "online_grocery",
+        "product_name": "Apples",
+        "food_category": "fruit",
+        "quantity": 0.87,
+        "unit": "kg",
+        "line_total_inr": 174.22,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.94
+      },
+      {
+        "purchased_at": "2026-10-13T12:10:00+05:30",
+        "merchant_type": "supermarket",
+        "product_name": "Curd",
+        "food_category": "dairy",
+        "quantity": 0.67,
+        "unit": "kg",
+        "line_total_inr": 88.69,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.97
+      },
+      {
+        "purchased_at": "2026-10-13T19:40:00+05:30",
+        "merchant_type": "local_grocery",
+        "product_name": "Wheat atta",
+        "food_category": "grains",
+        "quantity": 2.4,
+        "unit": "kg",
+        "line_total_inr": 462.98,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.88
+      },
+      {
+        "purchased_at": "2026-10-13T18:40:00+05:30",
+        "merchant_type": "online_grocery",
+        "product_name": "Packaged snacks",
+        "food_category": "processed_food",
+        "quantity": 3.27,
+        "unit": "pack",
+        "line_total_inr": 657.82,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.87
+      },
+      {
+        "purchased_at": "2026-10-23T17:40:00+05:30",
+        "merchant_type": "online_grocery",
+        "product_name": "Curd",
+        "food_category": "dairy",
+        "quantity": 0.64,
+        "unit": "kg",
+        "line_total_inr": 40.88,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.87
+      },
+      {
+        "purchased_at": "2026-10-23T13:25:00+05:30",
+        "merchant_type": "local_grocery",
+        "product_name": "Packaged snacks",
+        "food_category": "processed_food",
+        "quantity": 3.38,
+        "unit": "pack",
+        "line_total_inr": 663.64,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.89
+      },
+      {
+        "purchased_at": "2026-10-23T18:25:00+05:30",
+        "merchant_type": "supermarket",
+        "product_name": "Paneer",
+        "food_category": "dairy",
+        "quantity": 0.31,
+        "unit": "kg",
+        "line_total_inr": 41.52,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.97
+      },
+      {
+        "purchased_at": "2026-10-23T12:40:00+05:30",
+        "merchant_type": "supermarket",
+        "product_name": "Bananas",
+        "food_category": "fruit",
+        "quantity": 1.08,
+        "unit": "kg",
+        "line_total_inr": 148.07,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.88
+      }
+    ],
+    "food_delivery_orders": [
+      {
+        "ordered_at": "2026-10-07T20:15:00+05:30",
+        "platform": "food_delivery_app",
+        "items": [
+          {
+            "name": "Chicken biryani",
+            "quantity": 1,
+            "portion_count": 1
+          }
+        ],
+        "order_total_inr": 339.1
+      },
+      {
+        "ordered_at": "2026-10-19T20:15:00+05:30",
+        "platform": "food_delivery_app",
+        "items": [
+          {
+            "name": "Chicken biryani",
+            "quantity": 1,
+            "portion_count": 1
+          }
+        ],
+        "order_total_inr": 247.71
+      }
+    ],
+    "food_waste_declaration": {
+      "declaration_date": "2026-10-28",
+      "frequency": "3-4_times_week",
+      "usual_disposal": "municipal_mixed_waste",
+      "estimated_household_food_waste_kg_per_week": 4.8,
+      "self_reported": true
+    },
+    "coverage_note": "Purchases are not equivalent to consumption; household sharing, stock changes and meals outside home are uncertain."
+  },
+  "energy": {
+    "utility_bill_records": [
+      {
+        "utility": "electricity",
+        "provider": "fictional_DISCOM",
+        "billing_period": {
+          "start": "2026-09-01",
+          "end": "2026-09-30"
+        },
+        "meter": {
+          "meter_id_masked": "XXXX0019",
+          "previous_reading_kwh": 3137.7,
+          "current_reading_kwh": 3283.9,
+          "unit": "kWh",
+          "reading_type": "actual"
+        },
+        "bill": {
+          "amount_inr": 907.13,
+          "currency": "INR",
+          "document_status": "metadata_only_no_bill_file"
+        },
+        "reported_consumption_kwh": 146.2,
+        "source": "user_uploaded_bill_metadata"
+      }
+    ],
+    "gas_records": [
+      {
+        "fuel_type": "piped_natural_gas",
+        "billing_period": {
+          "start": "2026-09-01",
+          "end": "2026-09-30"
+        },
+        "quantity": 4.86,
+        "unit": "cylinder_equivalent",
+        "amount_inr": 946.56,
+        "source": "user_bill_metadata",
+        "document_status": "metadata_only_no_bill_file"
+      }
+    ],
+    "registered_devices": [
+      {
+        "device_type": "smartphone",
+        "model": "Samsung Galaxy A54",
+        "purchase_year": 2021,
+        "charging_pattern": "self_reported_not_metered"
+      },
+      {
+        "device_type": "laptop",
+        "model": "Dell Inspiron 14",
+        "purchase_year": 2022,
+        "charging_pattern": "self_reported_not_metered"
+      }
+    ],
+    "screen_time_records": [
+      {
+        "date": "2026-10-01",
+        "total_screen_time_minutes": 389,
+        "app_categories_minutes": {
+          "social": 67,
+          "video_streaming": 100,
+          "gaming": 51,
+          "productivity": 83,
+          "other": 28
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-02",
+        "total_screen_time_minutes": 187,
+        "app_categories_minutes": {
+          "social": 68,
+          "video_streaming": 99,
+          "gaming": 67,
+          "productivity": 9,
+          "other": 13
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-03",
+        "total_screen_time_minutes": 288,
+        "app_categories_minutes": {
+          "social": 42,
+          "video_streaming": 46,
+          "gaming": 12,
+          "productivity": 90,
+          "other": 45
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-04",
+        "total_screen_time_minutes": 304,
+        "app_categories_minutes": {
+          "social": 24,
+          "video_streaming": 81,
+          "gaming": 2,
+          "productivity": 95,
+          "other": 66
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-05",
+        "total_screen_time_minutes": 134,
+        "app_categories_minutes": {
+          "social": 62,
+          "video_streaming": 94,
+          "gaming": 60,
+          "productivity": 55,
+          "other": 52
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-06",
+        "total_screen_time_minutes": 307,
+        "app_categories_minutes": {
+          "social": 49,
+          "video_streaming": 30,
+          "gaming": 69,
+          "productivity": 13,
+          "other": 36
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-07",
+        "total_screen_time_minutes": 477,
+        "app_categories_minutes": {
+          "social": 27,
+          "video_streaming": 40,
+          "gaming": 52,
+          "productivity": 14,
+          "other": 69
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-08",
+        "total_screen_time_minutes": 375,
+        "app_categories_minutes": {
+          "social": 64,
+          "video_streaming": 16,
+          "gaming": 26,
+          "productivity": 88,
+          "other": 23
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-09",
+        "total_screen_time_minutes": 266,
+        "app_categories_minutes": {
+          "social": 79,
+          "video_streaming": 83,
+          "gaming": 13,
+          "productivity": 23,
+          "other": 26
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-10",
+        "total_screen_time_minutes": 257,
+        "app_categories_minutes": {
+          "social": 94,
+          "video_streaming": 79,
+          "gaming": 7,
+          "productivity": 5,
+          "other": 28
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-11",
+        "total_screen_time_minutes": 256,
+        "app_categories_minutes": {
+          "social": 38,
+          "video_streaming": 42,
+          "gaming": 5,
+          "productivity": 74,
+          "other": 40
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-12",
+        "total_screen_time_minutes": 451,
+        "app_categories_minutes": {
+          "social": 57,
+          "video_streaming": 43,
+          "gaming": 17,
+          "productivity": 19,
+          "other": 82
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-13",
+        "total_screen_time_minutes": 221,
+        "app_categories_minutes": {
+          "social": 32,
+          "video_streaming": 55,
+          "gaming": 59,
+          "productivity": 44,
+          "other": 55
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-14",
+        "total_screen_time_minutes": 288,
+        "app_categories_minutes": {
+          "social": 12,
+          "video_streaming": 46,
+          "gaming": 41,
+          "productivity": 26,
+          "other": 75
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-15",
+        "total_screen_time_minutes": 369,
+        "app_categories_minutes": {
+          "social": 52,
+          "video_streaming": 99,
+          "gaming": 25,
+          "productivity": 61,
+          "other": 75
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-16",
+        "total_screen_time_minutes": 468,
+        "app_categories_minutes": {
+          "social": 66,
+          "video_streaming": 1,
+          "gaming": 40,
+          "productivity": 99,
+          "other": 30
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-17",
+        "total_screen_time_minutes": 450,
+        "app_categories_minutes": {
+          "social": 23,
+          "video_streaming": 38,
+          "gaming": 53,
+          "productivity": 8,
+          "other": 73
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-18",
+        "total_screen_time_minutes": 282,
+        "app_categories_minutes": {
+          "social": 58,
+          "video_streaming": 50,
+          "gaming": 14,
+          "productivity": 7,
+          "other": 30
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-19",
+        "total_screen_time_minutes": 420,
+        "app_categories_minutes": {
+          "social": 31,
+          "video_streaming": 8,
+          "gaming": 15,
+          "productivity": 20,
+          "other": 17
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-20",
+        "total_screen_time_minutes": 198,
+        "app_categories_minutes": {
+          "social": 34,
+          "video_streaming": 98,
+          "gaming": 13,
+          "productivity": 53,
+          "other": 88
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-21",
+        "total_screen_time_minutes": 438,
+        "app_categories_minutes": {
+          "social": 52,
+          "video_streaming": 109,
+          "gaming": 3,
+          "productivity": 18,
+          "other": 73
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-22",
+        "total_screen_time_minutes": 455,
+        "app_categories_minutes": {
+          "social": 53,
+          "video_streaming": 42,
+          "gaming": 22,
+          "productivity": 25,
+          "other": 60
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-23",
+        "total_screen_time_minutes": 408,
+        "app_categories_minutes": {
+          "social": 25,
+          "video_streaming": 7,
+          "gaming": 45,
+          "productivity": 90,
+          "other": 61
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-24",
+        "total_screen_time_minutes": 429,
+        "app_categories_minutes": {
+          "social": 86,
+          "video_streaming": 62,
+          "gaming": 65,
+          "productivity": 18,
+          "other": 74
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-25",
+        "total_screen_time_minutes": 252,
+        "app_categories_minutes": {
+          "social": 28,
+          "video_streaming": 41,
+          "gaming": 64,
+          "productivity": 44,
+          "other": 73
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-26",
+        "total_screen_time_minutes": 361,
+        "app_categories_minutes": {
+          "social": 93,
+          "video_streaming": 16,
+          "gaming": 7,
+          "productivity": 56,
+          "other": 14
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-27",
+        "total_screen_time_minutes": 120,
+        "app_categories_minutes": {
+          "social": 79,
+          "video_streaming": 56,
+          "gaming": 10,
+          "productivity": 80,
+          "other": 48
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-28",
+        "total_screen_time_minutes": 339,
+        "app_categories_minutes": {
+          "social": 89,
+          "video_streaming": 102,
+          "gaming": 53,
+          "productivity": 15,
+          "other": 90
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      }
+    ],
+    "network_usage_records": [
+      {
+        "period_start": "2026-10-01",
+        "period_end": "2026-10-31",
+        "mobile_data_gb": 10.1,
+        "wifi_data_gb": 50.9,
+        "source": "device_network_usage_permission",
+        "note": "Data volume does not directly determine electricity use or network carbon emissions."
+      }
+    ],
+    "coverage_note": "Bills describe household totals unless allocation is available. Screen time/network volume are indirect signals, not direct kWh."
+  },
+  "clothes": {
+    "orders": [
+      {
+        "purchased_at": "2026-10-06T15:00+05:30",
+        "order_id": "SYN_USER_019-ORD-6",
+        "items": [
+          {
+            "product_name": "Socks pack",
+            "clothing_category": "innerwear",
+            "material": "cotton_blend",
+            "quantity": 3,
+            "unit_price_inr": 299,
+            "condition": "new",
+            "return_status": "kept",
+            "source": "user_authorized_order_history"
+          }
+        ]
+      },
+      {
+        "purchased_at": "2026-10-18T18:00+05:30",
+        "order_id": "SYN_USER_019-ORD-18",
+        "items": [
+          {
+            "product_name": "Cotton T-shirt",
+            "clothing_category": "tops",
+            "material": "cotton",
+            "quantity": 1,
+            "unit_price_inr": 499,
+            "condition": "new",
+            "return_status": "kept",
+            "source": "user_authorized_order_history"
+          }
+        ]
+      },
+      {
+        "purchased_at": "2026-10-26T18:00+05:30",
+        "order_id": "SYN_USER_019-ORD-26",
+        "items": [
+          {
+            "product_name": "Linen trousers",
+            "clothing_category": "bottoms",
+            "material": "linen",
+            "quantity": 1,
+            "unit_price_inr": 1299,
+            "condition": "new",
+            "return_status": "kept",
+            "source": "user_authorized_order_history"
+          }
+        ]
+      }
+    ],
+    "coverage_note": "Order history may omit cash purchases, gifts and purchases from disconnected merchants."
+  }
+}

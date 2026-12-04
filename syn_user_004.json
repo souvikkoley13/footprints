@@ -1,0 +1,758 @@
+{
+  "synthetic_user_id": "SYN_USER_004",
+  "synthetic_record": true,
+  "profile_period": {
+    "start": "2026-10-01",
+    "end": "2026-10-31"
+  },
+  "user_onboarding": {
+    "city": "Delhi",
+    "country": "India",
+    "household_size": 3,
+    "declared_vehicle_type": "metro+bus",
+    "declared_fuel_type": null,
+    "optional_diet_pattern": "vegetarian",
+    "user_confirmed_details": {
+      "usual_commute_days_per_week": 4,
+      "household_shares_electricity_bill": true,
+      "vehicle_is_personally_used": false
+    }
+  },
+  "permissions": {
+    "gps_location": false,
+    "movement_activity": true,
+    "digital_wellbeing": true,
+    "network_usage": true,
+    "grocery_receipt_extraction": true,
+    "clothing_order_history": true
+  },
+  "transport": {
+    "trip_records": [],
+    "movement_observations": [
+      {
+        "observed_at": "2026-10-02T23:55:00+05:30",
+        "steps": 10184,
+        "active_minutes": 79,
+        "source": "phone_activity_permission"
+      },
+      {
+        "observed_at": "2026-10-05T23:55:00+05:30",
+        "steps": 5505,
+        "active_minutes": 39,
+        "source": "phone_activity_permission"
+      },
+      {
+        "observed_at": "2026-10-09T23:55:00+05:30",
+        "steps": 13345,
+        "active_minutes": 101,
+        "source": "phone_activity_permission"
+      },
+      {
+        "observed_at": "2026-10-12T23:55:00+05:30",
+        "steps": 12165,
+        "active_minutes": 79,
+        "source": "phone_activity_permission"
+      },
+      {
+        "observed_at": "2026-10-16T23:55:00+05:30",
+        "steps": 3594,
+        "active_minutes": 53,
+        "source": "phone_activity_permission"
+      },
+      {
+        "observed_at": "2026-10-20T23:55:00+05:30",
+        "steps": 6257,
+        "active_minutes": 97,
+        "source": "phone_activity_permission"
+      },
+      {
+        "observed_at": "2026-10-24T23:55:00+05:30",
+        "steps": 7292,
+        "active_minutes": 91,
+        "source": "phone_activity_permission"
+      },
+      {
+        "observed_at": "2026-10-27T23:55:00+05:30",
+        "steps": 6304,
+        "active_minutes": 81,
+        "source": "phone_activity_permission"
+      }
+    ],
+    "coverage_note": "Sampled observation window; missing days are not zero travel. GPS-derived mode candidates are uncertain."
+  },
+  "food": {
+    "grocery_line_items": [
+      {
+        "purchased_at": "2026-10-03T16:10:00+05:30",
+        "merchant_type": "online_grocery",
+        "product_name": "Rice",
+        "food_category": "grains",
+        "quantity": 5.18,
+        "unit": "kg",
+        "line_total_inr": 510.33,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.84
+      },
+      {
+        "purchased_at": "2026-10-03T20:10:00+05:30",
+        "merchant_type": "supermarket",
+        "product_name": "Rice",
+        "food_category": "grains",
+        "quantity": 4.59,
+        "unit": "kg",
+        "line_total_inr": 992.44,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.88
+      },
+      {
+        "purchased_at": "2026-10-03T12:25:00+05:30",
+        "merchant_type": "local_grocery",
+        "product_name": "Packaged snacks",
+        "food_category": "processed_food",
+        "quantity": 3.12,
+        "unit": "pack",
+        "line_total_inr": 561.62,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.9
+      },
+      {
+        "purchased_at": "2026-10-03T20:40:00+05:30",
+        "merchant_type": "supermarket",
+        "product_name": "Oats",
+        "food_category": "grains",
+        "quantity": 0.36,
+        "unit": "kg",
+        "line_total_inr": 26.62,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.92
+      },
+      {
+        "purchased_at": "2026-10-03T16:25:00+05:30",
+        "merchant_type": "local_grocery",
+        "product_name": "Soy chunks",
+        "food_category": "pulses",
+        "quantity": 0.3,
+        "unit": "kg",
+        "line_total_inr": 54.61,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.9
+      },
+      {
+        "purchased_at": "2026-10-13T11:10:00+05:30",
+        "merchant_type": "local_grocery",
+        "product_name": "Rice",
+        "food_category": "grains",
+        "quantity": 5.49,
+        "unit": "kg",
+        "line_total_inr": 740.14,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.83
+      },
+      {
+        "purchased_at": "2026-10-13T12:40:00+05:30",
+        "merchant_type": "online_grocery",
+        "product_name": "Oats",
+        "food_category": "grains",
+        "quantity": 0.47,
+        "unit": "kg",
+        "line_total_inr": 75.76,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.94
+      },
+      {
+        "purchased_at": "2026-10-13T10:10:00+05:30",
+        "merchant_type": "online_grocery",
+        "product_name": "Fish",
+        "food_category": "seafood",
+        "quantity": 0.68,
+        "unit": "kg",
+        "line_total_inr": 127.89,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.95
+      },
+      {
+        "purchased_at": "2026-10-13T19:25:00+05:30",
+        "merchant_type": "local_grocery",
+        "product_name": "Curd",
+        "food_category": "dairy",
+        "quantity": 0.36,
+        "unit": "kg",
+        "line_total_inr": 75.81,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.89
+      },
+      {
+        "purchased_at": "2026-10-23T16:10:00+05:30",
+        "merchant_type": "supermarket",
+        "product_name": "Eggs",
+        "food_category": "eggs",
+        "quantity": 8.17,
+        "unit": "piece",
+        "line_total_inr": 1487.07,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.92
+      },
+      {
+        "purchased_at": "2026-10-23T16:25:00+05:30",
+        "merchant_type": "supermarket",
+        "product_name": "Rice",
+        "food_category": "grains",
+        "quantity": 4.52,
+        "unit": "kg",
+        "line_total_inr": 343.6,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.93
+      },
+      {
+        "purchased_at": "2026-10-23T18:25:00+05:30",
+        "merchant_type": "supermarket",
+        "product_name": "Eggs",
+        "food_category": "eggs",
+        "quantity": 6.69,
+        "unit": "piece",
+        "line_total_inr": 1312.16,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.88
+      },
+      {
+        "purchased_at": "2026-10-23T10:10:00+05:30",
+        "merchant_type": "online_grocery",
+        "product_name": "Rice",
+        "food_category": "grains",
+        "quantity": 3.89,
+        "unit": "kg",
+        "line_total_inr": 661.48,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.89
+      },
+      {
+        "purchased_at": "2026-10-23T18:25:00+05:30",
+        "merchant_type": "online_grocery",
+        "product_name": "Fish",
+        "food_category": "seafood",
+        "quantity": 0.72,
+        "unit": "kg",
+        "line_total_inr": 78.77,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.94
+      },
+      {
+        "purchased_at": "2026-10-23T19:25:00+05:30",
+        "merchant_type": "supermarket",
+        "product_name": "Paneer",
+        "food_category": "dairy",
+        "quantity": 0.26,
+        "unit": "kg",
+        "line_total_inr": 48.94,
+        "source": "user_authorized_receipt_item_extraction",
+        "extraction_confidence": 0.94
+      }
+    ],
+    "food_delivery_orders": [
+      {
+        "ordered_at": "2026-10-07T20:15:00+05:30",
+        "platform": "food_delivery_app",
+        "items": [
+          {
+            "name": "Chicken biryani",
+            "quantity": 1,
+            "portion_count": 1
+          }
+        ],
+        "order_total_inr": 405.52
+      },
+      {
+        "ordered_at": "2026-10-19T20:15:00+05:30",
+        "platform": "food_delivery_app",
+        "items": [
+          {
+            "name": "Dosa meal",
+            "quantity": 1,
+            "portion_count": 1
+          }
+        ],
+        "order_total_inr": 269.66
+      }
+    ],
+    "food_waste_declaration": null,
+    "coverage_note": "Purchases are not equivalent to consumption; household sharing, stock changes and meals outside home are uncertain."
+  },
+  "energy": {
+    "utility_bill_records": [
+      {
+        "utility": "electricity",
+        "provider": "fictional_DISCOM",
+        "billing_period": {
+          "start": "2026-09-01",
+          "end": "2026-09-30"
+        },
+        "meter": {
+          "meter_id_masked": "XXXX0004",
+          "previous_reading_kwh": 5077.9,
+          "current_reading_kwh": 5425.4,
+          "unit": "kWh",
+          "reading_type": "actual"
+        },
+        "bill": {
+          "amount_inr": 2527.2,
+          "currency": "INR",
+          "document_status": "metadata_only_no_bill_file"
+        },
+        "reported_consumption_kwh": 347.5,
+        "source": "user_uploaded_bill_metadata"
+      }
+    ],
+    "gas_records": [
+      {
+        "fuel_type": "piped_natural_gas",
+        "billing_period": {
+          "start": "2026-09-01",
+          "end": "2026-09-30"
+        },
+        "quantity": 3.49,
+        "unit": "standard_cubic_metre",
+        "amount_inr": 637.65,
+        "source": "user_bill_metadata",
+        "document_status": "metadata_only_no_bill_file"
+      }
+    ],
+    "registered_devices": [
+      {
+        "device_type": "smartphone",
+        "model": "Samsung Galaxy A54",
+        "purchase_year": 2023,
+        "charging_pattern": "self_reported_not_metered"
+      }
+    ],
+    "screen_time_records": [
+      {
+        "date": "2026-10-01",
+        "total_screen_time_minutes": 295,
+        "app_categories_minutes": {
+          "social": 87,
+          "video_streaming": 63,
+          "gaming": 6,
+          "productivity": 61,
+          "other": 16
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-02",
+        "total_screen_time_minutes": 281,
+        "app_categories_minutes": {
+          "social": 48,
+          "video_streaming": 70,
+          "gaming": 28,
+          "productivity": 4,
+          "other": 86
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-03",
+        "total_screen_time_minutes": 242,
+        "app_categories_minutes": {
+          "social": 12,
+          "video_streaming": 20,
+          "gaming": 12,
+          "productivity": 66,
+          "other": 55
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-04",
+        "total_screen_time_minutes": 296,
+        "app_categories_minutes": {
+          "social": 58,
+          "video_streaming": 40,
+          "gaming": 20,
+          "productivity": 92,
+          "other": 34
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-05",
+        "total_screen_time_minutes": 122,
+        "app_categories_minutes": {
+          "social": 31,
+          "video_streaming": 92,
+          "gaming": 52,
+          "productivity": 28,
+          "other": 43
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-06",
+        "total_screen_time_minutes": 400,
+        "app_categories_minutes": {
+          "social": 11,
+          "video_streaming": 26,
+          "gaming": 31,
+          "productivity": 55,
+          "other": 58
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-07",
+        "total_screen_time_minutes": 339,
+        "app_categories_minutes": {
+          "social": 29,
+          "video_streaming": 64,
+          "gaming": 48,
+          "productivity": 35,
+          "other": 18
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-08",
+        "total_screen_time_minutes": 211,
+        "app_categories_minutes": {
+          "social": 95,
+          "video_streaming": 23,
+          "gaming": 36,
+          "productivity": 23,
+          "other": 90
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-09",
+        "total_screen_time_minutes": 321,
+        "app_categories_minutes": {
+          "social": 33,
+          "video_streaming": 65,
+          "gaming": 30,
+          "productivity": 17,
+          "other": 89
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-10",
+        "total_screen_time_minutes": 378,
+        "app_categories_minutes": {
+          "social": 55,
+          "video_streaming": 11,
+          "gaming": 34,
+          "productivity": 3,
+          "other": 84
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-11",
+        "total_screen_time_minutes": 290,
+        "app_categories_minutes": {
+          "social": 56,
+          "video_streaming": 14,
+          "gaming": 39,
+          "productivity": 21,
+          "other": 33
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-12",
+        "total_screen_time_minutes": 373,
+        "app_categories_minutes": {
+          "social": 74,
+          "video_streaming": 4,
+          "gaming": 15,
+          "productivity": 39,
+          "other": 32
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-13",
+        "total_screen_time_minutes": 411,
+        "app_categories_minutes": {
+          "social": 24,
+          "video_streaming": 89,
+          "gaming": 14,
+          "productivity": 74,
+          "other": 49
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-14",
+        "total_screen_time_minutes": 176,
+        "app_categories_minutes": {
+          "social": 48,
+          "video_streaming": 109,
+          "gaming": 8,
+          "productivity": 51,
+          "other": 54
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-15",
+        "total_screen_time_minutes": 96,
+        "app_categories_minutes": {
+          "social": 72,
+          "video_streaming": 56,
+          "gaming": 5,
+          "productivity": 50,
+          "other": 63
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-16",
+        "total_screen_time_minutes": 257,
+        "app_categories_minutes": {
+          "social": 71,
+          "video_streaming": 98,
+          "gaming": 1,
+          "productivity": 88,
+          "other": 49
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-17",
+        "total_screen_time_minutes": 241,
+        "app_categories_minutes": {
+          "social": 83,
+          "video_streaming": 100,
+          "gaming": 40,
+          "productivity": 26,
+          "other": 65
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-18",
+        "total_screen_time_minutes": 253,
+        "app_categories_minutes": {
+          "social": 70,
+          "video_streaming": 65,
+          "gaming": 1,
+          "productivity": 0,
+          "other": 29
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-19",
+        "total_screen_time_minutes": 392,
+        "app_categories_minutes": {
+          "social": 18,
+          "video_streaming": 30,
+          "gaming": 31,
+          "productivity": 39,
+          "other": 48
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-20",
+        "total_screen_time_minutes": 465,
+        "app_categories_minutes": {
+          "social": 28,
+          "video_streaming": 43,
+          "gaming": 28,
+          "productivity": 95,
+          "other": 30
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-21",
+        "total_screen_time_minutes": 289,
+        "app_categories_minutes": {
+          "social": 89,
+          "video_streaming": 55,
+          "gaming": 21,
+          "productivity": 4,
+          "other": 46
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-22",
+        "total_screen_time_minutes": 142,
+        "app_categories_minutes": {
+          "social": 48,
+          "video_streaming": 107,
+          "gaming": 4,
+          "productivity": 97,
+          "other": 87
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-23",
+        "total_screen_time_minutes": 114,
+        "app_categories_minutes": {
+          "social": 62,
+          "video_streaming": 90,
+          "gaming": 14,
+          "productivity": 76,
+          "other": 30
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-24",
+        "total_screen_time_minutes": 160,
+        "app_categories_minutes": {
+          "social": 61,
+          "video_streaming": 64,
+          "gaming": 20,
+          "productivity": 81,
+          "other": 23
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-25",
+        "total_screen_time_minutes": 430,
+        "app_categories_minutes": {
+          "social": 73,
+          "video_streaming": 25,
+          "gaming": 4,
+          "productivity": 84,
+          "other": 45
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-26",
+        "total_screen_time_minutes": 175,
+        "app_categories_minutes": {
+          "social": 82,
+          "video_streaming": 74,
+          "gaming": 48,
+          "productivity": 72,
+          "other": 68
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-27",
+        "total_screen_time_minutes": 457,
+        "app_categories_minutes": {
+          "social": 62,
+          "video_streaming": 99,
+          "gaming": 57,
+          "productivity": 20,
+          "other": 13
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      },
+      {
+        "date": "2026-10-28",
+        "total_screen_time_minutes": 405,
+        "app_categories_minutes": {
+          "social": 82,
+          "video_streaming": 30,
+          "gaming": 59,
+          "productivity": 35,
+          "other": 69
+        },
+        "source": "digital_wellbeing_permission",
+        "note": "Usage duration is an indirect activity signal, not measured device electricity."
+      }
+    ],
+    "network_usage_records": [
+      {
+        "period_start": "2026-10-01",
+        "period_end": "2026-10-31",
+        "mobile_data_gb": 9.9,
+        "wifi_data_gb": 32.7,
+        "source": "device_network_usage_permission",
+        "note": "Data volume does not directly determine electricity use or network carbon emissions."
+      }
+    ],
+    "coverage_note": "Bills describe household totals unless allocation is available. Screen time/network volume are indirect signals, not direct kWh."
+  },
+  "clothes": {
+    "orders": [
+      {
+        "purchased_at": "2026-10-06T21:00+05:30",
+        "order_id": "SYN_USER_004-ORD-6",
+        "items": [
+          {
+            "product_name": "Denim jeans",
+            "clothing_category": "bottoms",
+            "material": "cotton_denim",
+            "quantity": 1,
+            "unit_price_inr": 1499,
+            "condition": "new",
+            "return_status": "kept",
+            "source": "user_authorized_order_history"
+          }
+        ]
+      },
+      {
+        "purchased_at": "2026-10-18T17:00+05:30",
+        "order_id": "SYN_USER_004-ORD-18",
+        "items": [
+          {
+            "product_name": "Socks pack",
+            "clothing_category": "innerwear",
+            "material": "cotton_blend",
+            "quantity": 3,
+            "unit_price_inr": 299,
+            "condition": "new",
+            "return_status": "kept",
+            "source": "user_authorized_order_history"
+          }
+        ]
+      },
+      {
+        "purchased_at": "2026-10-26T18:00+05:30",
+        "order_id": "SYN_USER_004-ORD-26",
+        "items": [
+          {
+            "product_name": "Socks pack",
+            "clothing_category": "innerwear",
+            "material": "cotton_blend",
+            "quantity": 3,
+            "unit_price_inr": 299,
+            "condition": "new",
+            "return_status": "kept",
+            "source": "user_authorized_order_history"
+          }
+        ]
+      }
+    ],
+    "coverage_note": "Order history may omit cash purchases, gifts and purchases from disconnected merchants."
+  }
+}
